@@ -31,3 +31,5 @@ document.getElementById('proj').innerHTML=P.map(function(p){return '<figure><div
 var d=document.getElementById('dots'),pn=document.getElementById('panel');d.onclick=function(e){e.stopPropagation();pn.classList.toggle('open')};document.onclick=function(){pn.classList.remove('open')};
 document.getElementById('qf').onsubmit=function(e){e.preventDefault();var f=new FormData(this);location.href='sms:+15105709866?&body='+encodeURIComponent('Free quote request: '+f.get('name')+', '+f.get('phone')+', '+f.get('service')+'. '+f.get('msg'))};
 </script></body></html>
+<style>.card .ph{height:88px;background-size:880% auto}.proj .ph{height:150px}</style>
+</style>
